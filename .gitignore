@@ -1,0 +1,60 @@
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.*.example
+.api_token
+
+# Runtime state & logs (created locally on first run)
+*.log
+logs/
+*.jsonl
+!*.example.jsonl
+kill_switch.lock.json
+bot.pid
+trade_state.db
+trade_state.db-wal
+trade_state.db-shm
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+state/
+vs_state/
+backups/
+rejeicoes*.csv
+rejeicoes.jsonl
+
+# Local data / artefacts
+ticks_*.csv
+btc_usdt_*.json
+*.tar.gz
+*.zip
+*.bak
+*.bak2
+*.bak3
+*.bak_*
+*.preserve_*
+*.bk
+*.orig
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node / OS / tools
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+.claude/
+.codex/
+.workbuddy-ai/
+.build/
